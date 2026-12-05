@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repository": "barezi5527/OnlineSoccer-Download",
-  "changedAt": "2026-12-05T04:27:03Z",
+  "changedAt": "2026-12-05T14:28:17Z",
   "source": "GitHub REST API – Downloadzähler der Release-Assets",
-  "totalDownloads": 1316,
+  "totalDownloads": 1323,
   "releases": [
     {
       "tag": "v1.2.4",
@@ -23,10 +23,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 24
+          "downloads": 25
         }
       ],
-      "downloads": 27
+      "downloads": 28
     },
     {
       "tag": "v1.2.3",
@@ -46,10 +46,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 76
+          "downloads": 77
         }
       ],
-      "downloads": 83
+      "downloads": 84
     },
     {
       "tag": "v1.2.2",
@@ -69,10 +69,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 140
+          "downloads": 141
         }
       ],
-      "downloads": 156
+      "downloads": 157
     },
     {
       "tag": "v1.2.1",
@@ -92,10 +92,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 219
+          "downloads": 220
         }
       ],
-      "downloads": 244
+      "downloads": 245
     },
     {
       "tag": "v1.2.0",
@@ -115,10 +115,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 233
+          "downloads": 234
         }
       ],
-      "downloads": 242
+      "downloads": 243
     },
     {
       "tag": "v1.1.0",
@@ -138,10 +138,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 249
+          "downloads": 250
         }
       ],
-      "downloads": 264
+      "downloads": 265
     },
     {
       "tag": "v1.0.0",
@@ -161,10 +161,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 275
+          "downloads": 276
         }
       ],
-      "downloads": 300
+      "downloads": 301
     }
   ]
 }
