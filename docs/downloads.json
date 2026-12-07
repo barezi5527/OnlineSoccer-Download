@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repository": "barezi5527/OnlineSoccer-Download",
-  "changedAt": "2026-12-06T21:56:13Z",
+  "changedAt": "2026-12-07T03:35:20Z",
   "source": "GitHub REST API – Downloadzähler der Release-Assets",
-  "totalDownloads": 1352,
+  "totalDownloads": 1359,
   "releases": [
     {
       "tag": "v1.2.4",
@@ -23,10 +23,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 29
+          "downloads": 30
         }
       ],
-      "downloads": 33
+      "downloads": 34
     },
     {
       "tag": "v1.2.3",
@@ -46,10 +46,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 81
+          "downloads": 82
         }
       ],
-      "downloads": 88
+      "downloads": 89
     },
     {
       "tag": "v1.2.2",
@@ -69,10 +69,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 145
+          "downloads": 146
         }
       ],
-      "downloads": 161
+      "downloads": 162
     },
     {
       "tag": "v1.2.1",
@@ -92,10 +92,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 224
+          "downloads": 225
         }
       ],
-      "downloads": 249
+      "downloads": 250
     },
     {
       "tag": "v1.2.0",
@@ -115,10 +115,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 238
+          "downloads": 239
         }
       ],
-      "downloads": 247
+      "downloads": 248
     },
     {
       "tag": "v1.1.0",
@@ -138,10 +138,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 254
+          "downloads": 255
         }
       ],
-      "downloads": 269
+      "downloads": 270
     },
     {
       "tag": "v1.0.0",
@@ -161,10 +161,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 280
+          "downloads": 281
         }
       ],
-      "downloads": 305
+      "downloads": 306
     }
   ]
 }
