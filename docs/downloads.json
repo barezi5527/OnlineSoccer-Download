@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "repository": "barezi5527/OnlineSoccer-Download",
-  "changedAt": "2026-12-21T15:43:23Z",
+  "changedAt": "2026-12-21T23:05:41Z",
   "source": "GitHub REST API – Downloadzähler der Release-Assets",
-  "totalDownloads": 1655,
+  "totalDownloads": 1664,
   "releases": [
     {
       "tag": "v1.2.6",
@@ -23,10 +23,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 3
+          "downloads": 4
         }
       ],
-      "downloads": 6
+      "downloads": 7
     },
     {
       "tag": "v1.2.5",
@@ -46,10 +46,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 4
+          "downloads": 5
         }
       ],
-      "downloads": 8
+      "downloads": 9
     },
     {
       "tag": "v1.2.4",
@@ -69,10 +69,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 71
+          "downloads": 72
         }
       ],
-      "downloads": 76
+      "downloads": 77
     },
     {
       "tag": "v1.2.3",
@@ -92,10 +92,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 122
+          "downloads": 123
         }
       ],
-      "downloads": 129
+      "downloads": 130
     },
     {
       "tag": "v1.2.2",
@@ -115,10 +115,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 186
+          "downloads": 187
         }
       ],
-      "downloads": 202
+      "downloads": 203
     },
     {
       "tag": "v1.2.1",
@@ -138,10 +138,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 265
+          "downloads": 266
         }
       ],
-      "downloads": 290
+      "downloads": 291
     },
     {
       "tag": "v1.2.0",
@@ -161,10 +161,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 279
+          "downloads": 280
         }
       ],
-      "downloads": 288
+      "downloads": 289
     },
     {
       "tag": "v1.1.0",
@@ -184,10 +184,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 295
+          "downloads": 296
         }
       ],
-      "downloads": 310
+      "downloads": 311
     },
     {
       "tag": "v1.0.0",
@@ -207,10 +207,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 321
+          "downloads": 322
         }
       ],
-      "downloads": 346
+      "downloads": 347
     }
   ]
 }
