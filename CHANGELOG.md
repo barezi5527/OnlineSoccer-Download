@@ -14,6 +14,16 @@ Noch nichts. Die nächste Version wird hier vorbereitet.
 
 ---
 
+## [1.2.6] – 2026-12-21
+
+### Behoben
+
+- **Zugabgabe Zusatz / Physio:** Bereits zum Physio gemeldete Spieler lassen sich wieder
+  abwählen. Die geänderte Auswahl wird auch dann gespeichert, wenn kein Spieler mehr
+  markiert ist.
+
+---
+
 ## [1.2.5] – 2026-12-21
 
 ### Geändert

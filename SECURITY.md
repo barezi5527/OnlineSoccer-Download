@@ -33,7 +33,8 @@ Sicherheitsfixes werden ausschließlich für die aktuelle stabile Version bereit
 
 | Version | Unterstützt | Bemerkung |
 |---|---|---|
-| 1.2.5 | ✅ | aktuelle stabile Version |
+| 1.2.6 | ✅ | aktuelle stabile Version |
+| 1.2.5 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.4 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.3 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.2 | ❌ | veraltet – bitte aktualisieren |
@@ -201,6 +202,11 @@ Spielserver geliefert werden, sowie Probleme des Spiel-Servers selbst.
 ## Sicherheitsrelevante Änderungen
 
 Vollständige Liste aller Versionen: [CHANGELOG.md](CHANGELOG.md).
+
+### 1.2.6 – 2026-12-21
+
+- Keine neuen Android-Berechtigungen; die Berechtigungsliste bleibt unverändert.
+- Das Release-Zertifikat und der Erstinstaller-Fingerprint bleiben gegenüber 1.2.5 unverändert.
 
 ### 1.2.4 – 2026-11-24
 
