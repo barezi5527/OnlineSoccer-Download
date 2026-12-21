@@ -14,6 +14,22 @@ Noch nichts. Die nächste Version wird hier vorbereitet.
 
 ---
 
+## [1.2.5] – 2026-12-21
+
+### Geändert
+
+- **Update-Prüfung:** Die App prüft beim Start und auf Wunsch über „Jetzt prüfen“ im
+  Updates-Posteingang auf ein neues Release.
+
+### Behoben
+
+- **Zugabgabe Zusatz / Physio:** Bereits zum Physio gemeldete Spieler bleiben dauerhaft
+  markiert sichtbar (Status aus `zuzu.php`); beim Senden werden die Spielernamen genannt.
+- **Trainer:** Nach dem Einstellen/Entlassen erscheint ein Prüfhinweis statt einer
+  Fehlermeldung, obwohl die Aktion übernommen wurde.
+
+---
+
 ## [1.2.4] – 2026-11-24
 
 ### Hinzugefügt

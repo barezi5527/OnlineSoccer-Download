@@ -33,7 +33,8 @@ Sicherheitsfixes werden ausschließlich für die aktuelle stabile Version bereit
 
 | Version | Unterstützt | Bemerkung |
 |---|---|---|
-| 1.2.4 | ✅ | aktuelle stabile Version |
+| 1.2.5 | ✅ | aktuelle stabile Version |
+| 1.2.4 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.3 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.2 | ❌ | veraltet – bitte aktualisieren |
 | 1.2.1 | ❌ | veraltet – bitte aktualisieren |

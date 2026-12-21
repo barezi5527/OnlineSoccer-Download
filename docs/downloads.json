@@ -1,10 +1,33 @@
 {
   "schema": 1,
   "repository": "barezi5527/OnlineSoccer-Download",
-  "changedAt": "2026-12-21T05:52:02Z",
+  "changedAt": "2026-12-21T09:10:00Z",
   "source": "GitHub REST API – Downloadzähler der Release-Assets",
   "totalDownloads": 1611,
   "releases": [
+    {
+      "tag": "v1.2.5",
+      "version": "1.2.5",
+      "title": "Online Soccer (inoffiziell) 1.2.5 – Physio, Trainer und Update-Prüfung",
+      "prerelease": false,
+      "publishedAt": "2026-12-21T09:10:00Z",
+      "pageUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/tag/v1.2.5",
+      "apk": {
+        "name": "OnlineSoccer-1.2.5-release.apk",
+        "size": 16042241,
+        "downloads": 0,
+        "sha256": "28c075cf58ad730aa95bd4569077e27659c11fcfe23fda9db6a774038ce0c234",
+        "downloadUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/download/v1.2.5/OnlineSoccer-1.2.5-release.apk"
+      },
+      "otherAssets": [
+        {
+          "name": "checksums.txt",
+          "size": 97,
+          "downloads": 0
+        }
+      ],
+      "downloads": 0
+    },
     {
       "tag": "v1.2.4",
       "version": "1.2.4",
