@@ -1,23 +1,23 @@
 {
   "schema": 1,
   "repository": "barezi5527/OnlineSoccer-Download",
-  "changedAt": "2026-12-21T09:09:34Z",
+  "changedAt": "2026-12-21T13:08:43Z",
   "source": "GitHub REST API – Downloadzähler der Release-Assets",
-  "totalDownloads": 1618,
+  "totalDownloads": 1633,
   "releases": [
     {
-      "tag": "v1.2.5",
-      "version": "1.2.5",
-      "title": "Online Soccer (inoffiziell) 1.2.5 – Physio, Trainer und Update-Prüfung",
+      "tag": "v1.2.6",
+      "version": "1.2.6",
+      "title": "Online Soccer (inoffiziell) 1.2.6 – Physio-Auswahl korrigiert",
       "prerelease": false,
-      "publishedAt": "2026-12-21T09:09:17Z",
-      "pageUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/tag/v1.2.5",
+      "publishedAt": "2026-12-21T13:07:51Z",
+      "pageUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/tag/v1.2.6",
       "apk": {
-        "name": "OnlineSoccer-1.2.5-release.apk",
+        "name": "OnlineSoccer-1.2.6-release.apk",
         "size": 16042241,
         "downloads": 0,
-        "sha256": "28c075cf58ad730aa95bd4569077e27659c11fcfe23fda9db6a774038ce0c234",
-        "downloadUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/download/v1.2.5/OnlineSoccer-1.2.5-release.apk"
+        "sha256": "7ce6369747c6e5abdbc1b23e488db725760f2bc77e68cc0ac26a102238c70022",
+        "downloadUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/download/v1.2.6/OnlineSoccer-1.2.6-release.apk"
       },
       "otherAssets": [
         {
@@ -29,6 +29,29 @@
       "downloads": 0
     },
     {
+      "tag": "v1.2.5",
+      "version": "1.2.5",
+      "title": "Online Soccer (inoffiziell) 1.2.5 – Physio, Trainer und Update-Prüfung",
+      "prerelease": false,
+      "publishedAt": "2026-12-21T09:09:17Z",
+      "pageUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/tag/v1.2.5",
+      "apk": {
+        "name": "OnlineSoccer-1.2.5-release.apk",
+        "size": 16042241,
+        "downloads": 4,
+        "sha256": "28c075cf58ad730aa95bd4569077e27659c11fcfe23fda9db6a774038ce0c234",
+        "downloadUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/download/v1.2.5/OnlineSoccer-1.2.5-release.apk"
+      },
+      "otherAssets": [
+        {
+          "name": "checksums.txt",
+          "size": 97,
+          "downloads": 2
+        }
+      ],
+      "downloads": 6
+    },
+    {
       "tag": "v1.2.4",
       "version": "1.2.4",
       "title": "Online Soccer (inoffiziell) 1.2.4 – Vertragssortierung und Positionspunkte",
@@ -38,7 +61,7 @@
       "apk": {
         "name": "OnlineSoccer-1.2.4-release.apk",
         "size": 16025857,
-        "downloads": 4,
+        "downloads": 5,
         "sha256": "c0e21d42be11e2cb7101995f93dedcc269a7bf51d9a66a35d3f33391f159f989",
         "downloadUrl": "https://github.com/barezi5527/OnlineSoccer-Download/releases/download/v1.2.4/OnlineSoccer-1.2.4-release.apk"
       },
@@ -46,10 +69,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 67
+          "downloads": 69
         }
       ],
-      "downloads": 71
+      "downloads": 74
     },
     {
       "tag": "v1.2.3",
@@ -69,10 +92,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 119
+          "downloads": 120
         }
       ],
-      "downloads": 126
+      "downloads": 127
     },
     {
       "tag": "v1.2.2",
@@ -92,10 +115,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 183
+          "downloads": 184
         }
       ],
-      "downloads": 199
+      "downloads": 200
     },
     {
       "tag": "v1.2.1",
@@ -115,10 +138,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 262
+          "downloads": 263
         }
       ],
-      "downloads": 287
+      "downloads": 288
     },
     {
       "tag": "v1.2.0",
@@ -138,10 +161,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 276
+          "downloads": 277
         }
       ],
-      "downloads": 285
+      "downloads": 286
     },
     {
       "tag": "v1.1.0",
@@ -161,10 +184,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 292
+          "downloads": 293
         }
       ],
-      "downloads": 307
+      "downloads": 308
     },
     {
       "tag": "v1.0.0",
@@ -184,10 +207,10 @@
         {
           "name": "checksums.txt",
           "size": 97,
-          "downloads": 318
+          "downloads": 319
         }
       ],
-      "downloads": 343
+      "downloads": 344
     }
   ]
 }
